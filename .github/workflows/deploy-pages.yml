@@ -55,4 +55,6 @@ jobs:
           git push --force origin pages
 
         env:
-          CI: true
+          REPO_URL: "zhenggeek-oier/github.io"
+          BUILD_PATH: ".vitepress/dist"
+          CUSTOM_DOMAIN: "zhenggeek-oier/github.io"
